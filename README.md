@@ -46,6 +46,3 @@ Run the interactive UI:
 python ui.py
 ```
 
-## Suggested GitHub Description
-
-AI smart city simulation using CSP, Kruskal's algorithm, genetic algorithms, A* routing, K-Means, and decision trees for urban planning, emergency response, and crime-risk prediction.
